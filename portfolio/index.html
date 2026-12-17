@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reuptake · 独立游戏与 AI 工程作品集</title>
+<meta name="description" content="Reuptake 的游戏与 AI 工程作品集。走进 Prediction Error，回放模检官的资产复验过程，查看 217M 和 1B 语言模型的真实实验记录。">
+<meta name="theme-color" content="#09090e">
+<meta name="color-scheme" content="dark">
+<meta name="author" content="Reuptake">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Reuptake — Games &amp; AI Engineering">
+<meta property="og:description" content="独立游戏、智能体工具和语言模型训练实验。">
+<meta property="og:image" content="https://reuptake-0721.github.io/portfolio/assets/tree.webp">
+<meta property="og:url" content="https://reuptake-0721.github.io/portfolio/">
+<link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+<link rel="preload" as="font" type="font/woff2" href="./assets/space.woff2" crossorigin>
+<link rel="stylesheet" href="./main.css">
+<script defer src="./main.js"></script>
+</head>
+<body><div id="site"><a class="skip" href="#work">跳至作品</a>
+ <header><div class="wrap bar"><a class="brand" href="#home"><img src="./assets/mark.svg" alt="" width="33" height="33">Reuptake</a><nav id="nav" aria-label="站内导航"><a href="#home">首页</a><a href="#work">精选项目</a><a href="#lab">实验室</a><a href="#about">关于我</a></nav>
+ <div class="actions"><a class="git-top" aria-label="GitHub" target="_blank" rel="noopener noreferrer" href="https://github.com/Reuptake-0721"><svg width="21" height="21" class="icon git" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21.7v-3.5c-3.6 1.2-3.6-1.8-5-2.3m11 5.8v-3.3c0-1-.1-1.7-.7-2.3 3.3-.4 6.7-1.6 6.7-7a5.4 5.4 0 0 0-1.5-3.8 5.2 5.2 0 0 0-.2-3.6S18 1.3 15 3a14 14 0 0 0-6 0C6 1.3 4.7 1.7 4.7 1.7a5.2 5.2 0 0 0-.2 3.6A5.4 5.4 0 0 0 3 9c0 5.4 3.4 6.6 6.7 7-.5.5-.7 1.2-.7 2.2"/></svg></a>
+ <button id="lang" aria-label="Switch to English"><svg width="17" height="17" class="icon world" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM2 12h20M12 2c6 6 6 14 0 20-6-6-6-14 0-20Z"/></svg>EN</button>
+ <a href="#contact" class="contactBtn">联系我 <svg width="15" height="15" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+ <button id="hamb" aria-controls="nav" aria-expanded="false" aria-label="导航菜单"><svg width="23" height="23" class="icon menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button></div></div></header>
+ <main><section id="home" class="wrap">
+ <div class="intro"><div class="kicker"><i></i> PORTFOLIO <span>/</span> 2026</div>
+ <h1>Reuptake<span>.</span></h1>
+ <p class="role">独立游戏开发者<b>×</b>AI 工程实践者</p>
+ <p class="summary">我用游戏讲述记忆与选择的故事，也训练小语言模型，研究智能体如何从失败中学习。</p>
+ <div class="cta"><a class="button primary" href="#work">浏览项目<svg width="18" height="18" class="icon down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a><a class="button cv" href="./Reuptake-zh.pdf" download><svg width="18" height="18" class="icon dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载简历</a></div>
+ </div>
+ <div class="heroart">
+ <canvas id="knot" tabindex="0" role="img" aria-label="可旋转的神经流线结，用方向键或拖动旋转"></canvas>
+ <div class="art-controls"><span><svg width="17" height="17" class="icon orbit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7c-2.5 1-4 2.5-4 5 0 3.5 4.5 6 10 6s10-2.5 10-6c0-2.5-1.5-4-4-5M8 15l4 3-4 3M12 3v10"/></svg>拖动旋转</span><button id="animate" aria-label="暂停动画"><svg width="15" height="15" class="icon pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6v12m8-12v12"/></svg></button></div>
+ </div></section>
+ <section id="work" class="wrap block">
+ <div class="sectionrow"><h2><svg width="26" height="26" class="icon star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6m0-15.6L4.2 19.8"/></svg>精选项目</h2><div class="filters" role="group" aria-label="项目分类">
+ <button data-filter="all" aria-pressed="true">全部</button><button data-filter="ai" aria-pressed="false">AI 工程</button><button data-filter="games" aria-pressed="false">游戏</button><button data-filter="xr" aria-pressed="false">3D 与 XR</button>
+ </div></div>
+ <div class="cards"><article data-cat="games"><button class="card" data-project="prediction" aria-haspopup="dialog">
+ <span class="cover prediction"><img src="./assets/tree.webp" alt="" loading="eager" width="720" height="405"><span class="picLabel">独立游戏</span></span>
+ <span class="cardbody"><strong>Prediction Error <svg width="21" height="21" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></strong><span class="desc">穿过突触通道与几何迷宫，玩家用手电光寻找出口，每一次照明都消耗自由能。</span>
+ <span class="tech">Unity <b>/</b> Steam</span></span></button></article><article data-cat="ai"><button class="card" data-project="mesh" aria-haspopup="dialog">
+ <span class="cover mesh"><img src="./assets/valve.webp" alt="" loading="eager" width="720" height="405"><span class="picLabel">AI 工程</span></span>
+ <span class="cardbody"><strong>模检官 <svg width="21" height="21" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></strong><span class="desc">为 Unity 静态资产添加质检与复验。模型提出建议，程序验证副本，保留原件。</span>
+ <span class="tech">Unity <b>/</b> AI Agent</span></span></button></article><article data-cat="games"><button class="card" data-project="offline" aria-haspopup="dialog">
+ <span class="cover offline"><img src="./assets/lab.webp" alt="" loading="eager" width="720" height="405"><span class="picLabel">独立游戏</span></span>
+ <span class="cardbody"><strong>断线综合征 <svg width="21" height="21" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></strong><span class="desc">一部打破第四面墙的视觉小说。设备时钟和玩家的输入节奏都会影响记忆修复。</span>
+ <span class="tech">Ren’Py <b>/</b> TapTap</span></span></button></article><article data-cat="ai"><button class="card" data-project="model" aria-haspopup="dialog">
+ <span class="cover model"><img src="./assets/layers.svg" alt="" loading="lazy" width="720" height="405"><span class="picLabel">AI 工程</span></span>
+ <span class="cardbody"><strong>语言模型训练实验 <svg width="21" height="21" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></strong><span class="desc">从 217M 预训练与微调到 1B 训练中断，查看两个模型的结构、损失曲线和实验边界。</span>
+ <span class="tech">PyTorch <b>/</b> MiniMind</span></span></button></article><article data-cat="xr"><button class="card" data-project="belt" aria-haspopup="dialog">
+ <span class="cover belt"><img src="./assets/airport.png" alt="" loading="lazy" width="720" height="405"><span class="picLabel">3D 与 XR</span></span>
+ <span class="cardbody"><strong>机场行李分拣仿真 <svg width="21" height="21" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></strong><span class="desc">调节行李间距，观察分流挡板的响应时间怎样改变复核数量和交接时间。</span>
+ <span class="tech">Modelica <b>/</b> 3D</span></span></button></article><article data-cat="xr"><button class="card" data-project="vision" aria-haspopup="dialog">
+ <span class="cover vision"><img src="./assets/xr.png" alt="" loading="lazy" width="720" height="405"><span class="picLabel">3D 与 XR</span></span>
+ <span class="cardbody"><strong>知境 AR <svg width="21" height="21" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></strong><span class="desc">团队项目。用实物样例和边界测试，验证识别结果与眼镜端讲解是否匹配。</span>
+ <span class="tech">ONNX <b>/</b> AR</span></span></button></article></div>
+ </section>
+ <section id="lab" class="wrap block">
+ <div class="sectionrow"><h2><svg width="26" height="26" class="icon star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6m0-15.6L4.2 19.8"/></svg>实验室</h2><a class="dataLink" download="Reuptake-loss.json" href="./assets/loss.json"><svg width="15" height="15" class="icon dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> 实验数据 · JSON</a></div>
+ <div class="panel">
+ <div class="labnav" role="group" aria-label="实验记录">
+ <button data-lab="train" aria-pressed="true">训练曲线</button><button data-lab="arch" aria-pressed="false">模型结构</button><button data-lab="trace" aria-pressed="false">智能体回放</button>
+ </div><div id="experiment"></div></div>
+ </section>
+ <section id="about" class="wrap block">
+ <div class="sectionrow"><h2><svg width="26" height="26" class="icon star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6m0-15.6L4.2 19.8"/></svg>关于我</h2></div>
+ <div class="aboutGrid"><div><p class="lead">我是 Reuptake，软件技术专业在读。</p>
+ <p>我在独立游戏里设计玩家能看到什么、能做什么。做智能体时，我把同样的问题交给程序。它看到了哪些证据？上一次有效的经验，这一次还适用吗？</p>
+ <p>我用 AI 辅助编程，自己负责需求、测试设计和结果复核。下一步我想研究智能体怎样识别过时的经验，在错误操作后安全地回退。</p>
+ <a href="https://reuptake-0721.github.io/" class="dataLink" rel="noopener noreferrer" target="_blank">阅读个人博客 <svg width="16" height="16" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+ <div class="record"><div><small>GAME DEV</small><div><h3>两部独立游戏</h3><p>《Prediction Error》与《断线综合征》</p></div></div><div><small>AI LAB</small><div><h3>小模型与工具调用</h3><p>MiniMind 训练实验、Unity 资产质检与自动复验</p></div></div><div><small>TESTING</small><div><h3>软件测试竞赛</h3><p>两道 Java 题通过 434 项本地测试，覆盖订单退款与车票预订。</p></div></div></div></div></section>
+ </main><footer id="contact"><div class="wrap">
+ <div class="footContact"><div><small>GET IN TOUCH</small><h2>聊聊游戏和 AI</h2></div>
+ <div class="social"><a href="https://github.com/Reuptake-0721" class="" rel="noopener noreferrer" target="_blank"><svg width="19" height="19" class="icon git" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21.7v-3.5c-3.6 1.2-3.6-1.8-5-2.3m11 5.8v-3.3c0-1-.1-1.7-.7-2.3 3.3-.4 6.7-1.6 6.7-7a5.4 5.4 0 0 0-1.5-3.8 5.2 5.2 0 0 0-.2-3.6S18 1.3 15 3a14 14 0 0 0-6 0C6 1.3 4.7 1.7 4.7 1.7a5.2 5.2 0 0 0-.2 3.6A5.4 5.4 0 0 0 3 9c0 5.4 3.4 6.6 6.7 7-.5.5-.7 1.2-.7 2.2"/></svg> GitHub <svg width="16" height="16" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a><a href="https://modelscope.cn/profile/reuptake" class="" rel="noopener noreferrer" target="_blank">ModelScope <svg width="16" height="16" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a><a href="https://reuptake-0721.github.io/" class="" rel="noopener noreferrer" target="_blank">个人博客 <svg width="16" height="16" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a><a class="button cv" href="./Reuptake-zh.pdf" download><svg width="18" height="18" class="icon dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载简历</a></div></div>
+ <div class="base"><a class="brand" href="#home"><img src="./assets/mark.svg" alt="" width="33" height="33">Reuptake</a><small>© 2026 Reuptake</small><a href="#home" class="dataLink">回到顶部 <svg width="16" height="16" class="icon back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></div>
+ </div></footer></div><dialog id="detail"></dialog></body></html>
