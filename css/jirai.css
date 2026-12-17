@@ -1255,6 +1255,9 @@ body.no-lace .footer::before { display: none; }
 }
 
 /* ---------------------------------------------- 响应式 */
+@media (min-width: 981px) and (max-width: 1080px) {
+  .nav-links a { padding-inline: var(--sp-1-5); }
+}
 @media (max-width: 980px) {
   .layout { grid-template-columns: minmax(0, 1fr); }
   .side { position: static; }
@@ -1262,6 +1265,10 @@ body.no-lace .footer::before { display: none; }
     position: fixed;
     top: var(--nav-h);
     left: 0; right: 0;
+    max-height: calc(100vh - var(--nav-h));
+    max-height: calc(100dvh - var(--nav-h));
+    overflow-y: auto;
+    overscroll-behavior: contain;
     flex-direction: column;
     align-items: stretch;
     gap: 0;
